@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "local-rag": {
+      "type": "local",
+      "command": ["npx", "-y", "mcp-local-rag"],
+      "enabled": true,
+      "environment": {
+        "BASE_DIR": "/Users/armand/opencodesessio5/documents",
+        "DB_PATH": "/Users/armand/opencodesessio5/.rag/lancedb",
+        "CACHE_DIR": "/Users/armand/opencodesessio5/.rag/models",
+        "MODEL_NAME": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+        "RAG_DTYPE": "q8"
+      }
+    }
+  }
+}
